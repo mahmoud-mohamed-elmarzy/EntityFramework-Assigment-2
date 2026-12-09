@@ -1,7 +1,6 @@
 ﻿using EntityFramework__Assigment_2;
 using EventHubApp.Data.Configurations;
 using Microsoft.EntityFrameworkCore;
-
 namespace EventHubApp.Data;
 
 public class DbContextApp : DbContext
